@@ -1,0 +1,51 @@
+{% extends "base.html" %} {% block content %}
+<div id="ui-panel">
+  <h2>🛰️ Global Orbit Analyzer</h2>
+
+  <div class="control-group">
+    <label>Constellation:</label>
+    <select id="category-select">
+      <option value="ISS">ISS (Space Stations)</option>
+      <option value="GPS">GPS Network</option>
+      <option value="STARLINK">Starlink (Top 50)</option>
+      <option value="WEATHER">Weather & Earth Res.</option>
+      <option value="SCIENCE">Science & Astrophysics</option>
+    </select>
+  </div>
+
+  <div class="control-group">
+    <label>Filter by Name:</label>
+    <input
+      type="text"
+      id="sat-search"
+      placeholder="e.g. NOAA, HUBBLE..."
+      autocomplete="off"
+    />
+  </div>
+
+  <div class="control-group">
+    <label>Time Offset: <span id="offset-val">0</span>m</label>
+    <input
+      type="range"
+      id="time-slider"
+      min="-180"
+      max="180"
+      value="0"
+      step="1"
+    />
+  </div>
+
+  <hr />
+
+  <div id="telemetry-data">
+    <div class="data-group">
+      <label>Active Units:</label> <span id="unit-count">0</span>
+    </div>
+    <div class="data-group">
+      <label>Avg Altitude:</label> <span id="avg-alt">---</span>
+    </div>
+  </div>
+</div>
+
+<div id="canvas-container"></div>
+{% endblock %}

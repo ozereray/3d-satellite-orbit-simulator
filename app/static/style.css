@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #050505; /* Derin Uzay Siyahı */
+  font-family: "Consolas", "Courier New", monospace; /* Mühendislik Fontu */
+  color: #fff;
+}
+
+#canvas-container {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#ui-panel {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(10, 15, 30, 0.75);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 8px;
+
+  /* pointer-events: none;  <-- BU SATIRI SİL VEYA 'auto' YAP */
+  pointer-events: auto; /* Butonların tıklanabilmesi için bu olmalı */
+
+  z-index: 1000; /* Panel her zaman en üstte kalsın */
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+#ui-panel h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #00ffff;
+  border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+  padding-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.data-group {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.data-group label {
+  color: #8892b0;
+  display: inline-block;
+  width: 90px;
+}
+
+.data-group span {
+  color: #e6f1ff;
+  font-weight: bold;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: rgba(0, 255, 255, 0.2);
+  margin: 15px 0;
+}
+
+#sat-search {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: #00ffff;
+  font-family: inherit;
+  border-radius: 4px;
+  outline: none;
+  box-sizing: border-box;
+}
+#sat-search:focus {
+  border-color: #00ffff;
+  background: rgba(0, 255, 255, 0.15);
+}
